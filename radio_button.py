@@ -62,10 +62,6 @@ if no_radio_input.is_enabled():
 else:
     print("No radio button is DISABLED")
 
-
-
-
-
 driver.quit()
 
 

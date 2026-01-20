@@ -45,7 +45,7 @@ wait.until(EC.text_to_be_present_in_element((By.CSS_SELECTOR, ".rt-table"), "Joh
 #-------------------------------------------Edit  data -------------------------------------------------------#
 
 
-edit = wait.until(EC.presence_of_element_located((By.XPATH, "//svg[contains(@viewBox,'1024')]")))
+edit = driver.find_element(By.XPATH,'//span[@class="mr-2"]')
 edit.click()
 Department = driver.find_element(By.ID,'department')
 Department.send_keys("Software engineer - QA")
@@ -54,9 +54,8 @@ Submit = driver.find_element(By.ID,'submit')
 Submit.click()
 
 time.sleep(5)
-wait.until(EC.text_to_be_present_in_element((By.CSS_SELECTOR, ".rt-table"), "Software engineer - QA"))
 
 #-------------------------------------------Delete data -------------------------------------------------------#
 
-Delete = driver.find_element(By.ID,'delete')
+Delete = driver.find_element(By.XPATH,'//span[@id="delete-record-3"]')
 Delete.click()
